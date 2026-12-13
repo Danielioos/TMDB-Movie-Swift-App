@@ -2,7 +2,7 @@
 
 Ez egy Swift és SwiftUI technológiával készült iOS alkalmazás, amely a The Movie Database (TMDB) API segítségével jeleníti meg a legjobb értékelésű sorozatokat.
 
-Az alkalmazás lehetőséget biztosít a sorozatok böngészésére és a kiválasztott sorozatok részletes adatainak megtekintésére.
+Az alkalmazás lehetőséget biztosít a legnépszerűbb sorozatok böngészésére és a kiválasztott sorozatok részletes adatainak megtekintésére.
 
 Az alkalmazás főbb funkciói:
 
